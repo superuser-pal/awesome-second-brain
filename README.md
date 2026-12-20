@@ -191,6 +191,7 @@ qmd update && qmd embed
 | Everything above            | —                                                                           |
 | [Bun](https://bun.sh)       | Activates hook scripts: security, write validation, message classification. |
 | [Git](https://git-scm.com/) | Version history and zero-data-loss representation.                          |
+| [ReMynd](https://remyndai.com) | - |
 
 ### Power tier
 
